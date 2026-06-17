@@ -1,0 +1,46 @@
+[
+  {
+    "id": "u1",
+    "name": "PetShop Delhi",
+    "email": "admin@petvet.com",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "9876543210",
+    "location": "New Delhi",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "u2",
+    "name": "Kitty Corner",
+    "email": "kitty@petvet.com",
+    "password": "kitty123",
+    "role": "seller",
+    "phone": "9876543211",
+    "location": "Mumbai",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+    "createdAt": "2025-01-05T10:00:00Z"
+  },
+  {
+    "id": "u3",
+    "name": "Pet Comfort",
+    "email": "comfort@petvet.com",
+    "password": "comfort123",
+    "role": "seller",
+    "phone": "9876543212",
+    "location": "Bangalore",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100",
+    "createdAt": "2025-01-10T14:30:00Z"
+  },
+  {
+    "id": "u4",
+    "name": "John Buyer",
+    "email": "john@petvet.com",
+    "password": "john123",
+    "role": "user",
+    "phone": "9876543213",
+    "location": "Chennai",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100",
+    "createdAt": "2025-01-12T08:00:00Z"
+  }
+]
